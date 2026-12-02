@@ -1,6 +1,6 @@
 cask "codex-intel" do
-  version "26.1120.50957"
-  sha256 "20c92bf5a3b580d71dea2b8fab450312c458145bd6f411469ca33db7e8c641a9"
+  version "26.1123.91003"
+  sha256 "af958f3385fafcf3064863928f4c19e71150290f5ca4c03854d5e68ef408c39f"
 
   url "https://github.com/soham2008xyz/codex-intel/releases/download/#{version}-intel/Codex-Intel.zip"
   name "Codex"
